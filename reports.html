@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DermCare Admin Dashboard</title>
+
+<link rel="stylesheet" href="admin.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+
+    <div class="left-top">
+        <button class="menu-btn" onclick="toggleSidebar()">
+            <i class="fa fa-bars"></i>
+        </button>
+
+        <div class="logo">
+            <a href="admin.html"><img src="Stackly-logo-Blue.webp" alt="DermCare Logo"></a>
+        </div>
+    </div>
+
+    <div class="user-info">
+        <i class="fa fa-envelope email-icon"></i>
+        <span id="userEmail">admin@dermcareclinic.com</span>
+    </div>
+
+</div>
+
+<!-- OVERLAY -->
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+
+<!-- SIDEBAR -->
+<div class="sidebar" id="sidebar">
+
+    <button class="close-btn" onclick="toggleSidebar()">
+        <i class="fa fa-times"></i>
+    </button>
+
+    <a href="admin.html"><i class="fa fa-home"></i> Dashboard</a>
+    <a href="patients.html"><i class="fa fa-user"></i> Patients</a>
+    <a href="doctors.html"><i class="fa fa-user-md"></i> Doctors</a>
+    <a href="appointments.html"><i class="fa fa-calendar-check"></i> Appointments</a>
+    <a href="treatments.html"><i class="fa fa-spa"></i> Treatments</a>
+    <a href="reports.html"><i class="fa fa-chart-line"></i> Reports</a>
+    <a href="settings.html"><i class="fa fa-cog"></i> Settings</a>
+
+    <a class="sidebar-logout" href="index.html">
+    <i class="fa fa-sign-out-alt"></i> Logout
+    </a>
+
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main">
+
+    <!-- WELCOME -->
+    <div class="card">
+        <h2>Welcome to DermCare Clinic Admin 👋</h2>
+        <p>Manage patients, appointments, treatments, and dermatology reports in one place.</p>
+    </div>
+
+    <!-- REPORT CARDS -->
+<div class="doctor-grid">
+
+    <div class="doctor-card">
+        <h3>Patient Growth</h3>
+        <p>Monthly increase in new patients</p>
+        <p>Growth Rate: +18%</p>
+        <span class="badge active">Increasing</span>
+    </div>
+
+    <div class="doctor-card">
+        <h3>Doctor Performance</h3>
+        <p>Average treatment success per doctor</p>
+        <p>Rating: 4.8 / 5</p>
+        <span class="badge active">Excellent</span>
+    </div>
+
+    <div class="doctor-card">
+        <h3>Appointment Load</h3>
+        <p>Daily clinic appointment traffic</p>
+        <p>Avg: 40 / day</p>
+        <span class="badge leave">High Load</span>
+    </div>
+
+    <div class="doctor-card">
+        <h3>Treatment Demand</h3>
+        <p>Most requested dermatology services</p>
+        <p>Top: Laser Therapy</p>
+        <span class="badge active">Stable</span>
+    </div>
+
+    <div class="doctor-card">
+        <h3>Revenue Analysis</h3>
+        <p>Monthly income trend</p>
+        <p>Growth: +12%</p>
+        <span class="badge active">Positive</span>
+    </div>
+
+    <div class="doctor-card">
+        <h3>Skin Conditions Trend</h3>
+        <p>Most common cases in clinic</p>
+        <p>Top: Acne & Pigmentation</p>
+        <span class="badge leave">Monitoring</span>
+    </div>
+
+</div>
+
+
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>

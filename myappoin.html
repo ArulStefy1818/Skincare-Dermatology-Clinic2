@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DermCare Client Dashboard</title>
+
+<link rel="stylesheet" href="admin.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+
+    <div class="left-top">
+        <button class="menu-btn" onclick="toggleSidebar()">
+            <i class="fa fa-bars"></i>
+        </button>
+
+        <div class="logo">
+            <a href="client.html">
+                <img src="Stackly-logo-Blue.webp" alt="DermCare Logo">
+            </a>
+        </div>
+    </div>
+
+    <!-- EMAIL TOP RIGHT -->
+    <div class="user-info">
+        <i class="fa fa-envelope email-icon"></i>
+        <span id="userEmail">client@example.com</span>
+    </div>
+
+</div>
+
+<!-- OVERLAY -->
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+
+<!-- SIDEBAR -->
+<div class="sidebar" id="sidebar">
+
+    <button class="close-btn" onclick="toggleSidebar()">
+        <i class="fa fa-times"></i>
+    </button>
+
+    <a href="client.html"><i class="fa fa-home"></i> Dashboard</a>
+    <a href="myappoin.html"><i class="fa fa-calendar-check"></i> My Appointments</a>
+    <a href="clienttreat.html"><i class="fa fa-spa"></i> Treatments</a>
+    <a href="clientreport.html"><i class="fa fa-file-medical"></i> Reports</a>
+    <a href="clientsetting.html"><i class="fa fa-cog"></i> Settings</a>
+
+    <!-- LOGOUT -->
+     
+    <!-- MOBILE LOGOUT BUTTON -->
+<a href="index.html" class="mobile-logout">
+    <i class="fa fa-sign-out-alt"></i> Logout
+</a>
+     
+
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main">
+
+    <!-- WELCOME CARD -->
+    <div class="card">
+        <h2>Welcome to DermCare Client Dashboard 👋</h2>
+        <p>Book appointments, view treatments, and track your skin health reports.</p>
+    </div>
+
+    <!-- APPOINTMENTS GRID -->
+    <div class="doctor-grid">
+
+        <!-- APPOINTMENT 1 -->
+        <div class="doctor-card">
+            <h3>Laser Skin Treatment</h3>
+            <p><i class="fa fa-calendar"></i> 10 July 2026</p>
+            <p><i class="fa fa-clock"></i> 11:00 AM</p>
+            <p><i class="fa fa-user-md"></i> Dr. Meera</p>
+            <span class="badge active">Confirmed</span>
+
+            <div class="appointment-actions">
+                <button class="btn view">View</button>
+                <button class="btn edit">Reschedule</button>
+                <button class="btn delete">Cancel</button>
+            </div>
+        </div>
+
+        <!-- APPOINTMENT 2 -->
+        <div class="doctor-card">
+            <h3>Acne Consultation</h3>
+            <p><i class="fa fa-calendar"></i> 15 July 2026</p>
+            <p><i class="fa fa-clock"></i> 2:00 PM</p>
+            <p><i class="fa fa-user-md"></i> Dr. John</p>
+            <span class="badge leave">Pending</span>
+
+            <div class="appointment-actions">
+                <button class="btn view">View</button>
+                <button class="btn edit">Reschedule</button>
+                <button class="btn delete">Cancel</button>
+            </div>
+        </div>
+
+        <!-- APPOINTMENT 3 -->
+        <div class="doctor-card">
+            <h3>Hydra Facial Session</h3>
+            <p><i class="fa fa-calendar"></i> 20 July 2026</p>
+            <p><i class="fa fa-clock"></i> 4:30 PM</p>
+            <p><i class="fa fa-user-md"></i> Dr. Anita</p>
+            <span class="badge active">Confirmed</span>
+
+            <div class="appointment-actions">
+                <button class="btn view">View</button>
+                <button class="btn edit">Reschedule</button>
+                <button class="btn delete">Cancel</button>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+<!-- CLIENT JS -->
+<script src="client.js"></script>
+
+</body>
+</html>

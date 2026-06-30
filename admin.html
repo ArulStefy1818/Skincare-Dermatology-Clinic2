@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DermCare Admin Dashboard</title>
+
+<link rel="stylesheet" href="admin.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+
+    <div class="left-top">
+        <button class="menu-btn" onclick="toggleSidebar()">
+            <i class="fa fa-bars"></i>
+        </button>
+
+        <div class="logo">
+            <a href="admin.html"><img src="Stackly-logo-Blue.webp" alt="DermCare Logo"></a>
+        </div>
+    </div>
+
+    <div class="user-info">
+        <i class="fa fa-envelope email-icon"></i>
+        <span id="userEmail">admin@dermcareclinic.com</span>
+    </div>
+
+</div>
+
+<!-- OVERLAY -->
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+
+<!-- SIDEBAR -->
+<div class="sidebar" id="sidebar">
+
+    <button class="close-btn" onclick="toggleSidebar()">
+        <i class="fa fa-times"></i>
+    </button>
+
+    <a href="admin.html"><i class="fa fa-home"></i> Dashboard</a>
+    <a href="patients.html"><i class="fa fa-user"></i> Patients</a>
+    <a href="doctors.html"><i class="fa fa-user-md"></i> Doctors</a>
+    <a href="appointments.html"><i class="fa fa-calendar-check"></i> Appointments</a>
+    <a href="treatments.html"><i class="fa fa-spa"></i> Treatments</a>
+    <a href="reports.html"><i class="fa fa-chart-line"></i> Reports</a>
+    <a href="settings.html"><i class="fa fa-cog"></i> Settings</a>
+
+    <a class="sidebar-logout" href="index.html">
+    <i class="fa fa-sign-out-alt"></i> Logout
+    </a>
+
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main">
+
+    <!-- WELCOME -->
+    <div class="card">
+        <h2>Welcome to DermCare Clinic Admin 👋</h2>
+        <p>Manage patients, appointments, treatments, and dermatology reports in one place.</p>
+    </div>
+
+    <!-- STATS -->
+    <div class="stats">
+
+        <div class="stat-card">
+            <i class="fa fa-users"></i>
+            <h3>2,450</h3>
+            <p>Total Patients</p>
+        </div>
+
+        <div class="stat-card">
+            <i class="fa fa-user-md"></i>
+            <h3>18</h3>
+            <p>Dermatologists</p>
+        </div>
+
+        <div class="stat-card">
+            <i class="fa fa-calendar-check"></i>
+            <h3>320</h3>
+            <p>Appointments</p>
+        </div>
+
+        <div class="stat-card">
+            <i class="fa fa-spa"></i>
+            <h3>1,120</h3>
+            <p>Treatments Done</p>
+        </div>
+
+    </div>
+
+    <!-- CLINIC PANELS -->
+    <div class="dashboard-grid">
+
+        <!-- PATIENTS -->
+        <div class="panel">
+            <h3>Recent Patients</h3>
+            <ul>
+                <li>Arjun Kumar - Acne Treatment</li>
+                <li>Priya Sharma - Skin Allergy</li>
+                <li>Rahul - Laser Therapy</li>
+                <li>Divya - Pigmentation Care</li>
+            </ul>
+        </div>
+
+        <!-- APPOINTMENTS -->
+        <div class="panel">
+            <h3>Today's Appointments</h3>
+            <ul>
+                <li>10:00 AM - Facial Acne Consultation</li>
+                <li>11:30 AM - Laser Treatment</li>
+                <li>2:00 PM - Skin Allergy Check</li>
+                <li>4:00 PM - Anti-aging Therapy</li>
+            </ul>
+        </div>
+
+        <!-- TREATMENTS -->
+        <div class="panel">
+            <h3>Popular Treatments</h3>
+            <ul>
+                <li>Acne Scar Removal</li>
+                <li>Laser Hair Reduction</li>
+                <li>Hydra Facial</li>
+                <li>Skin Brightening Therapy</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- DOCTOR ACTIVITY -->
+    <div class="dashboard-grid">
+
+        <div class="panel">
+            <h3>On Duty Doctors</h3>
+            <ul>
+                <li>Dr. Meera - Skin Specialist</li>
+                <li>Dr. John - Laser Expert</li>
+                <li>Dr. Anita - Cosmetic Dermatology</li>
+            </ul>
+        </div>
+
+        <div class="panel">
+            <h3>Skin Conditions (Cases)</h3>
+            <ul>
+                <li>Acne - 42%</li>
+                <li>Hyperpigmentation - 25%</li>
+                <li>Allergy - 18%</li>
+                <li>Eczema - 15%</li>
+            </ul>
+        </div>
+
+        <div class="panel">
+            <h3>Recent Activity</h3>
+            <ul>
+                <li>New patient registered</li>
+                <li>Laser treatment completed</li>
+                <li>Payment received ₹12,000</li>
+                <li>Report generated</li>
+            </ul>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>

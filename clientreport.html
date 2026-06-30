@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DermCare Client Dashboard</title>
+
+<link rel="stylesheet" href="admin.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+
+    <div class="left-top">
+        <button class="menu-btn" onclick="toggleSidebar()">
+            <i class="fa fa-bars"></i>
+        </button>
+
+        <div class="logo">
+            <a href="client.html">
+                <img src="Stackly-logo-Blue.webp" alt="DermCare Logo">
+            </a>
+        </div>
+    </div>
+
+    <!-- EMAIL TOP RIGHT -->
+    <div class="user-info">
+        <i class="fa fa-envelope email-icon"></i>
+        <span id="userEmail">client@example.com</span>
+    </div>
+
+</div>
+
+<!-- OVERLAY -->
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+
+<!-- SIDEBAR -->
+<div class="sidebar" id="sidebar">
+
+    <button class="close-btn" onclick="toggleSidebar()">
+        <i class="fa fa-times"></i>
+    </button>
+
+    <a href="client.html"><i class="fa fa-home"></i> Dashboard</a>
+    <a href="myappoin.html"><i class="fa fa-calendar-check"></i> My Appointments</a>
+    <a href="clienttreat.html"><i class="fa fa-spa"></i> Treatments</a>
+    <a href="clientreport.html"><i class="fa fa-file-medical"></i> Reports</a>
+    <a href="clientsetting.html"><i class="fa fa-cog"></i> Settings</a>
+
+    <!-- LOGOUT -->
+     
+    <a href="index.html"><i class="fa fa-sign-out-alt"></i> Logout</a>
+     
+
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main">
+
+    <!-- WELCOME CARD -->
+    <div class="card">
+        <h2>Welcome to DermCare Client Dashboard 👋</h2>
+        <p>Book appointments, view treatments, and track your skin health reports.</p>
+    </div>
+
+    <!-- REPORTS SECTION -->
+<div class="report-wrapper">
+
+    <h2 class="report-title">Skin Health Reports 📊</h2>
+
+    <!-- REPORT GRID -->
+    <div class="report-grid">
+
+        <!-- REPORT CARD 1 -->
+        <div class="report-card report-acne">
+            <h3>Acne Severity Report</h3>
+            <p><i class="fa fa-calendar"></i> 25 June 2026</p>
+            <p>Status: <span class="tag mild">Mild</span></p>
+            <button class="report-btn">View Report</button>
+        </div>
+
+        <!-- REPORT CARD 2 -->
+        <div class="report-card report-skin">
+            <h3>Skin Type Analysis</h3>
+            <p><i class="fa fa-calendar"></i> 20 June 2026</p>
+            <p>Type: <span class="tag oily">Oily Skin</span></p>
+            <button class="report-btn">View Report</button>
+        </div>
+
+        <!-- REPORT CARD 3 -->
+        <div class="report-card report-allergy">
+            <h3>Allergy Test Report</h3>
+            <p><i class="fa fa-calendar"></i> 18 June 2026</p>
+            <p>Status: <span class="tag negative">Negative</span></p>
+            <button class="report-btn">View Report</button>
+        </div>
+
+        <!-- REPORT CARD 4 -->
+        <div class="report-card report-pigment">
+            <h3>Pigmentation Check</h3>
+            <p><i class="fa fa-calendar"></i> 10 June 2026</p>
+            <p>Level: <span class="tag moderate">Moderate</span></p>
+            <button class="report-btn">View Report</button>
+        </div>
+
+    </div>
+
+    <!-- SUMMARY -->
+    <div class="report-summary">
+
+        <div class="summary-box">
+            <i class="fa fa-file-medical"></i>
+            <h3>4</h3>
+            <p>Total Reports</p>
+        </div>
+
+        <div class="summary-box">
+            <i class="fa fa-check-circle"></i>
+            <h3>3</h3>
+            <p>Normal</p>
+        </div>
+
+        <div class="summary-box">
+            <i class="fa fa-exclamation-triangle"></i>
+            <h3>1</h3>
+            <p>Needs Attention</p>
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+<!-- CLIENT JS -->
+<script src="client.js"></script>
+
+</body>
+</html>

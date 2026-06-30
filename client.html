@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DermCare Client Dashboard</title>
+
+<link rel="stylesheet" href="admin.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+
+    <div class="left-top">
+        <button class="menu-btn" onclick="toggleSidebar()">
+            <i class="fa fa-bars"></i>
+        </button>
+
+        <div class="logo">
+            <a href="client.html">
+                <img src="Stackly-logo-Blue.webp" alt="DermCare Logo">
+            </a>
+        </div>
+    </div>
+
+    <!-- EMAIL TOP RIGHT -->
+    <div class="user-info">
+        <i class="fa fa-envelope email-icon"></i>
+        <span id="userEmail">client@example.com</span>
+    </div>
+
+</div>
+
+<!-- OVERLAY -->
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+
+<!-- SIDEBAR -->
+<div class="sidebar" id="sidebar">
+
+    <button class="close-btn" onclick="toggleSidebar()">
+        <i class="fa fa-times"></i>
+    </button>
+
+    <a href="client.html"><i class="fa fa-home"></i> Dashboard</a>
+    <a href="myappoin.html"><i class="fa fa-calendar-check"></i> My Appointments</a>
+    <a href="clienttreat.html"><i class="fa fa-spa"></i> Treatments</a>
+    <a href="clientreport.html"><i class="fa fa-file-medical"></i> Reports</a>
+    <a href="clientsetting.html"><i class="fa fa-cog"></i> Settings</a>
+
+    <!-- LOGOUT -->
+     
+    <!-- MOBILE LOGOUT BUTTON -->
+<a href="index.html" class="mobile-logout">
+    <i class="fa fa-sign-out-alt"></i> Logout
+</a>
+     
+
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main">
+
+    <!-- WELCOME CARD -->
+    <div class="card">
+        <h2>Welcome to DermCare Client Dashboard 👋</h2>
+        <p>Book appointments, view treatments, and track your skin health reports.</p>
+    </div>
+
+    <!-- CLIENT STATS -->
+    <div class="stats">
+
+        <div class="stat-card">
+            <i class="fa fa-calendar-check"></i>
+            <h3>5</h3>
+            <p>Appointments</p>
+        </div>
+
+        <div class="stat-card">
+            <i class="fa fa-spa"></i>
+            <h3>3</h3>
+            <p>Treatments</p>
+        </div>
+
+        <div class="stat-card">
+            <i class="fa fa-file-medical"></i>
+            <h3>2</h3>
+            <p>Reports</p>
+        </div>
+
+        <div class="stat-card">
+            <i class="fa fa-user-md"></i>
+            <h3>1</h3>
+            <p>Assigned Doctor</p>
+        </div>
+
+    </div>
+
+    <!-- QUICK ACTIONS -->
+    <div class="dashboard-grid">
+
+        <div class="panel">
+            <h3>Quick Actions ⚡</h3>
+            <ul>
+                <li>Book New Appointment</li>
+                <li>Download Medical Reports</li>
+                <li>View Treatment History</li>
+                <li>Contact Doctor</li>
+            </ul>
+        </div>
+
+        <div class="panel">
+            <h3>Upcoming Appointment 📅</h3>
+            <ul>
+                <li>10 July 2026 - 11:00 AM</li>
+                <li>Laser Skin Treatment</li>
+                <li>Doctor: Dr. Meera</li>
+                <li>Status: Confirmed</li>
+            </ul>
+        </div>
+
+        <div class="panel">
+            <h3>Latest Treatment 💉</h3>
+            <ul>
+                <li>Hydra Facial</li>
+                <li>Date: 25 June 2026</li>
+                <li>Result: Good Improvement</li>
+                <li>Next Session: 15 Days</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- HEALTH PROGRESS SECTION -->
+    <div class="card">
+        <h3>Skin Health Progress 📊</h3>
+
+        <div class="chart-placeholder">
+            <p>Progress Chart Coming Soon (Acne / Pigmentation / Glow Index)</p>
+        </div>
+    </div>
+
+    <!-- REPORTS + HISTORY -->
+    <div class="dashboard-grid">
+
+        <div class="panel">
+            <h3>Recent Reports 📄</h3>
+            <ul>
+                <li>Acne Severity Report - Mild</li>
+                <li>Skin Type Analysis - Oily Skin</li>
+                <li>Allergy Test - Negative</li>
+            </ul>
+        </div>
+
+        <div class="panel">
+            <h3>Prescription History 💊</h3>
+            <ul>
+                <li>Clindamycin Gel</li>
+                <li>Vitamin C Serum</li>
+                <li>Sunscreen SPF 50+</li>
+            </ul>
+        </div>
+
+        <div class="panel">
+            <h3>Recent Activity 🔔</h3>
+            <ul>
+                <li>Appointment booked successfully</li>
+                <li>Report uploaded by doctor</li>
+                <li>Payment completed ₹2,500</li>
+                <li>Follow-up scheduled</li>
+            </ul>
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+<!-- CLIENT JS -->
+<script src="client.js"></script>
+
+</body>
+</html>

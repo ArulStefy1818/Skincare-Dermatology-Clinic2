@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DermCare Admin Dashboard</title>
+
+<link rel="stylesheet" href="admin.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+
+    <div class="left-top">
+        <button class="menu-btn" onclick="toggleSidebar()">
+            <i class="fa fa-bars"></i>
+        </button>
+
+        <div class="logo">
+            <a href="admin.html"><img src="Stackly-logo-Blue.webp" alt="DermCare Logo"></a>
+        </div>
+    </div>
+
+    <div class="user-info">
+        <i class="fa fa-envelope email-icon"></i>
+        <span id="userEmail">admin@dermcareclinic.com</span>
+    </div>
+
+</div>
+
+<!-- OVERLAY -->
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+
+<!-- SIDEBAR -->
+<div class="sidebar" id="sidebar">
+
+    <button class="close-btn" onclick="toggleSidebar()">
+        <i class="fa fa-times"></i>
+    </button>
+
+    <a href="admin.html"><i class="fa fa-home"></i> Dashboard</a>
+    <a href="patients.html"><i class="fa fa-user"></i> Patients</a>
+    <a href="doctors.html"><i class="fa fa-user-md"></i> Doctors</a>
+    <a href="appointments.html"><i class="fa fa-calendar-check"></i> Appointments</a>
+    <a href="treatments.html"><i class="fa fa-spa"></i> Treatments</a>
+    <a href="reports.html"><i class="fa fa-chart-line"></i> Reports</a>
+    <a href="settings.html"><i class="fa fa-cog"></i> Settings</a>
+
+    <a class="sidebar-logout" href="index.html">
+    <i class="fa fa-sign-out-alt"></i> Logout
+    </a>
+
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main">
+
+    <!-- WELCOME -->
+    <div class="card">
+        <h2>Welcome to DermCare Clinic Admin 👋</h2>
+        <p>Manage patients, appointments, treatments, and dermatology reports in one place.</p>
+    </div>
+
+    <!-- TREATMENT CARDS -->
+<div class="doctor-grid">
+
+    <div class="doctor-card">
+        <h3>Acne Treatment</h3>
+        <p>Deep cleansing + medical therapy</p>
+        <p>Duration: 30 mins</p>
+        <p>Price: ₹1500</p>
+        <span class="badge active">Available</span>
+    </div>
+
+    <div class="doctor-card">
+        <h3>Laser Therapy</h3>
+        <p>Skin resurfacing laser treatment</p>
+        <p>Duration: 45 mins</p>
+        <p>Price: ₹5000</p>
+        <span class="badge active">Available</span>
+    </div>
+
+    <div class="doctor-card">
+        <h3>Chemical Peel</h3>
+        <p>Skin brightening & pigmentation removal</p>
+        <p>Duration: 40 mins</p>
+        <p>Price: ₹3000</p>
+        <span class="badge active">Available</span>
+    </div>
+
+    <div class="doctor-card">
+        <h3>Microneedling</h3>
+        <p>Scar reduction & skin rejuvenation</p>
+        <p>Duration: 50 mins</p>
+        <p>Price: ₹4500</p>
+        <span class="badge leave">Limited</span>
+    </div>
+
+    <div class="doctor-card">
+        <h3>Anti-Aging Therapy</h3>
+        <p>Wrinkle reduction & skin tightening</p>
+        <p>Duration: 60 mins</p>
+        <p>Price: ₹7000</p>
+        <span class="badge active">Available</span>
+    </div>
+
+    <div class="doctor-card">
+        <h3>Skin Allergy Care</h3>
+        <p>Diagnosis & medical treatment</p>
+        <p>Duration: 30 mins</p>
+        <p>Price: ₹1200</p>
+        <span class="badge leave">Limited</span>
+    </div>
+
+</div>
+
+
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>
